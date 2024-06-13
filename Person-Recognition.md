@@ -1,1 +1,0 @@
-Using AI algorithms for person recognition, the doorbell can accurately identify visitors, mail carriers, etc., and differentiate their identities.
