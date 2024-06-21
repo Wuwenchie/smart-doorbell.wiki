@@ -1,4 +1,4 @@
-Welcome to the AI-Doorbell wiki!
+Welcome to the smart-doorbell(or AI-Doorbell) wiki!
 
 This is the AI-Doorbell wiki report. In these pages, we'll introduce our product. Please enjoy!
 
